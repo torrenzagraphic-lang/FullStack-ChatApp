@@ -158,6 +158,6 @@ export async function getConversation(userId) {
     return conversations.sort((a, b) => {
         const timeA = a.lastMessage?.createdAt || new Date(0);
         const timeB = b.lastMessage?.createdAt || new Date(0);
-        return new Date(timeB) - new Date(timeA);
+        return timeB - timeA;
     });
 }
