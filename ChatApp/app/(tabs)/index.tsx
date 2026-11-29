@@ -15,7 +15,9 @@ const HomeScreen = () => {
             <Text style={{ marginTop: 20, fontSize: 18 }}>
                 Username: {user?.name || user?.email || "No user"}
             </Text>
+            
         </View>
+    
     );
 };
 
