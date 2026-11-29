@@ -159,5 +159,6 @@ export async function getConversation(userId) {
         const timeA = a.lastMessage?.createdAt || new Date(0);
         const timeB = b.lastMessage?.createdAt || new Date(0);
         return timeB - timeA;
+        
     });
 }
